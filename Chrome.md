@@ -19,9 +19,10 @@
 * Copy as Markdown
 * [Google Calendar - Weekend coloration - FR](http://userscripts.org/scripts/show/77649) 下載後再拖到 Extensions 頁
 * Google Dictionary (offical)
+* Humble New Tab Page
 * Incredible StartPage
 * I wanna quit Facebook Shopping Group
-* JSONView
+* JSON Formatter 或 JSONView
 * Lazarus: 會暫存表單輸入，誤關瀏覽器時有機會救回來。
 * New Tong Wen Tang
 * Readerful
@@ -30,6 +31,7 @@
 * QPush - 從電腦快推到手機
 * Buffer
 * Dev HTTP Client
+* Postman - REST Client (Packaged App)
 * RSS Feed Reader
 * Ruby API Search
 * Send to Kindle: 可以把網頁文章的醜樣板、JavaScript 都清除掉，變成好閱讀的格式（不一定真的要有 Kindle）
@@ -70,3 +72,5 @@
 | extensions  | https://chrome.google.com/webstore/search/%s?hl=en-US               |
 | fbd         | https://developers.facebook.com/tools/debug/og/object?q=%s          |
 | ve          | http://video.eyny.com/search.php?keyword=%s&createtime=0&channel=0&key=title&page=1|
+| usd         | {google:baseURL}search?q=%susd=?twd                                 |
+| jpy         | {google:baseURL}search?q=%sjpy=?twd                                 |

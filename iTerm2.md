@@ -1,5 +1,8 @@
 # General
 
+* 勾選 Allow clipboard access to terminal apps (允許某些預設無法 copy 的程式也可 copy, 如 tmux)
+* 取消 Confirm closing multiple sessions (多 tabs 關閉時不警告，但保留 `cmd+Q` 的警告)
+
 # Appearance
 
 # Profiles

@@ -43,7 +43,7 @@ Dimming amount 調小一點，大概 10% 的位子
 # Keys
 
 * 新增 cmd + shift + (上/下/左/右) : Select Split Pane on (Above/Below/Left/Right)
-* 新增 option + ←：Send Escape Sequence > 填入 b (往前跳一個 word) (會跟 Profiles > Keys 的內容衝突)
+* 新增 option + ←：Send Escape Sequence > 填入 b (往前跳一個 word) (會跟 Profiles > Keys 的設定衝突，要去砍掉。此行為可能要重開 iTerm 才會生效)
 * 新增 option + →：Send Escape Sequence > 填入 f (往後跳一個 word)
 * 修改 cmd + ←：Send Hex Code > 填入 0x01 (跳到行首)
 * 修改 cmd + →：Send Hex Code > 填入 0x05 (跳到行尾)

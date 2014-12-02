@@ -119,6 +119,17 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
 
 參考 [ERB-Sublime-Snippets 的 Resolve conflicting tab trigger 一節](https://github.com/matthewrobertson/ERB-Sublime-Snippets#resolve-conflicting-tab-trigger)
 
+## GitGutter
+
+打開 Preferences > Packages Settings > Bracket Highlighter > GitGutter Settings - User
+
+``` json
+{
+  "non_blocking": true,
+  "show_markers_on_untracked_file": true
+}
+```
+
 # Preferences > Key Bindings - User 
 
 ``` json

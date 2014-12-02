@@ -5,11 +5,21 @@
 
 # Appearance
 
+取消 Hide tab bar when there is only one tab
+Dimming amount 調小一點，大概 10% 的位子
+勾選 Dimming affects only text, not background.
+
 # Profiles
 
 ## Profiles > General
 
+* 選擇 Reuse previous session's directory
+
 ## Profiles > Colors
+
+下載並匯入 [Tomorrow Night Bright.itermcolors](https://github.com/chriskempson/tomorrow-theme/blob/master/iTerm2/Tomorrow%20Night%20Bright.itermcolors)
+
+* 從 Load Presets... 下拉選單中選擇 Tomorrow Night Bright (如果只用內建的，可用 Tango Dark)
 
 ## Profiles > Text
 
@@ -20,13 +30,15 @@
 
 ## Profiles > Window
 
+* Transparency 調到大約 5%~10%
+* Columns 調到 100
+* Rows 調到 30
+
 ## Profiles > Terminal
 
-## Profiles > Session
+* Scrollback Lines 調到 10,000
 
 ## Profiles > Keys
-
-## Profiles > Advanced
 
 # Keys
 

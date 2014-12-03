@@ -15,35 +15,48 @@
 
 有些不見得大家都要裝
 
-* Alignment
+### 我基本上都會裝的
+
+* Alignment (cmd+shift+a 多行對齊)
+* Emmet (Zen Code)
+* Git (用 Command Palette 下 git 指令)
+* GitGutter (行號旁邊顯示 +-)
+* Githubinator (用 Command Palette 開啓在 Github 上的檔案/blame)
+* Rails Latest Migration
+* Related Files
+* RSpec
+* Seti_UI
+* CTags
+* ERB_Snippets (if, ife, else, end, lt 等 snippets)
+* SideBarEnhancements
+* Color Highlighter
+
+### 未整理
+
 * All Autocomplete
-* ApplySyntax
+* ApplySyntax (偵測正確的語法，例如 rb => ruby, ror, rspec...)
 * BeautifyRuby
 * BracketHighlighter
 * ColorPicker
-* CTags
-* Emmet
-* ERB Snippets
-* Git
-* GitGutter
-* GitHubinator
 * Haml
+* knockdown (Github Flavored Markdown 語法標色)
 * Markdown Preview
+* Markdown Preview (有 GFM)
+* Package Control
 * PackageResourceViewer
 * PlainTasks
+* Rail latest migration (用 Command Palette 開啓最後一個migration file)
 * Rails Developer Snippets
-* Rails Latest Migration
 * Rails Migrations List
-* Related Files
-* RSpec
 * Ruby Debugger
 * Sass
-* Seti_UI
-* SideBarEnhancements
-* SmartMarkdown
-* Sublimall
+* SCSS
+* SCSS Snippets
+* SmartMarkdown (但會導致中文輸入問題)
 * SublimeCodeIntel
+* SublimeLinter
 * SublimeREPL
+* Tomorrow Color Schemes
 * TrailingSpaces
 
 # Package Settings

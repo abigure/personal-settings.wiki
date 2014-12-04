@@ -6,6 +6,12 @@
 
 他應該也會順便幫你把 default shell 改成 zsh
 
+# Command line tools
+
+## subl
+
+    ln -s /Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl /usr/local/bin/subl
+
 # Settings
 
 ## Theme

@@ -87,6 +87,10 @@
 * 打開 Calendar.app > Preferences > General > Start week on 改成 Monday，這樣 widgets 也會跟著改
 * 中央氣象局溫度趨勢預報圖，用 Safari 打開後 Open in Dashboard
 
+## DNS
+
+1. `168.95.192.1`
+2. `8.8.8.8`
 
 ## 其他設定
 

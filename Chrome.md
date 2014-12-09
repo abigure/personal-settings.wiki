@@ -1,7 +1,8 @@
 # Chrome 設定
+
 * Settings
   * Advanced Sync Settings
-    * 取消勾選 Bookmarks 跟 Open Tabs
+    * 取消勾選 Bookmarks 跟 Open Tabs (因為我要用 Xmarks 同步。除了此項目以外，其他的項目都只要設過一次就會同步了)
   * Passwords and forms
     * 取消勾選 Offer to save passwords I enter on the web.
   * Languages
@@ -17,8 +18,7 @@
 * FlashBlock
 * Google Analytics Opt-out
 * Copy as Markdown
-* [Google Calendar - Weekend coloration - FR](http://userscripts.org/scripts/show/77649) 下載後再拖到 Extensions 頁
-* Google Dictionary (offical)
+* Google Dictionary (official)
 * Humble New Tab Page
 * Incredible StartPage
 * I wanna quit Facebook Shopping Group
@@ -48,11 +48,12 @@
 
 透過 tempermonkey 套用 [Google Calendar - Weekend coloration](http://userscripts.org/scripts/source/77648.user.js)
 
+自從改使用 Apple 內建的 Calendar 串接 Google Calendar 後就很少開網頁版，這部分就不是必要了。
+
 ### YouTube, NicoNico 影片下載外掛
 
 * Youtube Downloader 似乎已經全面從 Chrome app store 消失，優質替代方案 = Firefox + `Youtube Video and Audio Downloader` Add-on
 * NicoNico 則用 Firefox + NicoFox
-
 
 ## 自定搜尋引擎
 
@@ -63,8 +64,7 @@
 | cam         | http://dictionary.cambridge.org/search/british/?source=gadgets&q=%s |
 | mw          | http://www.merriam-webster.com/dictionary/%s                        |
 | oxd         | http://oxforddictionaries.com/search/english/?direct=1&multi=1&q=%s |
-| rg4         | {google:baseURL}search?q=%s+site:guides.rubyonrails.org             |
-| rg          | {google:baseURL}search?q=%s+site:guides.rubyonrails.org/v3.2.14/    |
+| rg         | {google:baseURL}search?q=%s+site:guides.rubyonrails.org             |
 | rb          | (from Ruby API Search Extension)                                    |
 | fkcc        | http://www.flickr.com/search/?q=%s&l=cc&ct=0&mt=all&adv=1           |
 | issue       | (issue tracking system)                                             |
@@ -74,3 +74,4 @@
 | ve          | http://video.eyny.com/search.php?keyword=%s&createtime=0&channel=0&key=title&page=1|
 | usd         | {google:baseURL}search?q=%susd=?twd                                 |
 | jpy         | {google:baseURL}search?q=%sjpy=?twd                                 |
+| todo        | {google:baseURL}search?q=remind+me+to+%s                            |

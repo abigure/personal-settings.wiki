@@ -56,5 +56,5 @@ gentoo 最類似傳統的 linux prompt，且速度快。
     fi
 
     # Preferred editor
-    BUNDLER_EDITOR='vim'
-    GIT_EDITOR='vim'
+    export BUNDLER_EDITOR='subl'
+    export GIT_EDITOR='vim'

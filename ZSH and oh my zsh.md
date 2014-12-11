@@ -52,7 +52,7 @@ gentoo 最類似傳統的 linux prompt，且速度快。
     if [[ -n $SSH_CONNECTION ]]; then
       export EDITOR='vim'
     else
-      export EDITOR='st' # TODO: not sure if it would work
+      export EDITOR='subl'
     fi
 
     # Preferred editor

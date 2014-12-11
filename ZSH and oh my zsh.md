@@ -35,7 +35,7 @@ gentoo 最類似傳統的 linux prompt，且速度快。
     # aliases
     alias lla="ls -al"
     alias work="stt; stree .;"
-    alias finder "open -a Finder "
+    alias finder="open -a Finder "
 
     # fix broken Chinese chars
     export LC_ALL=en_US.UTF-8

@@ -138,6 +138,7 @@ Features > Calculator > Ignore thousands separator
 
 
 ### Dock 空白
+
 在 Console 下
 
     defaults write com.apple.dock persistent-apps -array-add '{tile-data={}; tile-type="spacer-tile";}'
@@ -146,6 +147,8 @@ Features > Calculator > Ignore thousands separator
 
     killall Dock
 
+> Mac OSX 10.10 這招似乎不管用
+
 ### 釋放記憶體 Service
 
 1. 參考 [快樂小藥師-如何釋放mac的記憶體](http://mulicia.pixnet.net/blog/post/28075876-%E5%A6%82%E4%BD%95%E9%87%8B%E6%94%BEmac%E7%9A%84%E8%A8%98%E6%86%B6%E9%AB%94)
@@ -153,6 +156,10 @@ Features > Calculator > Ignore thousands separator
 3. 命名為 "Purge Memory"
 
 或是去下載 Memory Clean.app
+
+或想要手動清除時，在 terminal 打
+
+    purge
 
 ## 解除 iTunes play button 綁架
 
@@ -234,6 +241,9 @@ Preferences > Keys
     * cmd+shift+m : 縮放
   * Mission Control
     * ctrl+shift+← : Show notification center
+  * LightPaper
+    * cmd+shift+[ : Next Document
+    * cmd+shift+] : Previous Document
   * Ehon
     * ↑ : Next Page
     * ↓ : Previous Page

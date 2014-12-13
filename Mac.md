@@ -220,7 +220,10 @@ Preferences > Keys
 * Insert a subtopic: cmd+return
 * Insert a topic: shift+return
 
+> 後來推出的 [Coggle](https://coggle.it/) 更好用，但是是網頁版。
+
 ### System Preferences
+
 * General > Appearance > Graphite
 * Accessibility > Zoom
   * 游標大小: 調整到與 System Preferences 右上角的 search box 同高

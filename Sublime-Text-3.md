@@ -169,13 +169,18 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
 		".gemtags"
 	],
 	"find_selected_text": true,
-	"font_face": "Source Code Pro",
-	"font_size": 13.0,
-        //"font_face": "Anonymous Pro",
-	//"font_size": 16.0,
-	"highlight_line": true,
+
+	// Option 1:
+	// "font_face": "Source Code Pro",
+	// "font_size": 13.0,
+
+	// Option 2:	
+	"font_face": "Anonymous Pro",
 	"line_padding_bottom": 1,
 	"line_padding_top": 1,
+	"font_size": 14.0,
+
+	"highlight_line": true,
 	"fade_fold_buttons": false,
 	"bold_folder_labels": true,
 	"ignored_packages":

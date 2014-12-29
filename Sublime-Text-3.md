@@ -171,6 +171,8 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
 	"find_selected_text": true,
 	"font_face": "Source Code Pro",
 	"font_size": 13.0,
+        //"font_face": "Anonymous Pro",
+	//"font_size": 16.0,
 	"highlight_line": true,
 	"ignored_packages":
 	[

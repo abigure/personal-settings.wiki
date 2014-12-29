@@ -11,3 +11,7 @@ https://github.com/adobe-fonts/source-code-pro/releases
 ## Noto Sans
 
 https://www.google.com/get/noto/
+
+## Anonymous Pro
+
+http://www.marksimonson.com/fonts/view/anonymous-pro

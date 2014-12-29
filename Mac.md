@@ -237,6 +237,7 @@ Preferences > Keys
   2. 繁體中文
   3. 簡體中文
 * Keyboard > Key Repeat 跟 Delay Until Repeat 都拉到最右邊
+* Keyboard > Text > Spelling > Set up... > 勾選 U.S. English & 取消 British English
 * Keyboard > Keyboard Shortcuts > Application Shortcuts
   * Input Source 兩個都打開
   * All Application

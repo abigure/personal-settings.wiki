@@ -174,6 +174,10 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
         //"font_face": "Anonymous Pro",
 	//"font_size": 16.0,
 	"highlight_line": true,
+	"line_padding_bottom": 1,
+	"line_padding_top": 1,
+	"fade_fold_buttons": false,
+	"bold_folder_labels": true,
 	"ignored_packages":
 	[
 		"Vintage"

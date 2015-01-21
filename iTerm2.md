@@ -52,3 +52,4 @@
 * 新增 `option` + `→`：Send Escape Sequence > 填入 f (往後跳一個 word)
 * 修改 `cmd` + `←`：Send Hex Code > 填入 0x01 (跳到行首)
 * 修改 `cmd` + `→`：Send Hex Code > 填入 0x05 (跳到行尾)
+* 新增 `F9`：Send Text > 填入 `next\n` (pry debug 時使用)

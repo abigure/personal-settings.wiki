@@ -147,8 +147,10 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
 
 ``` json
 [
-	{"keys": ["super+shift+r"], "command": "reveal_in_side_bar"},
-	{"keys": ["ctrl+shift+r"], "command": "reindent" , "args": {"single_line": false}}
+  {"keys": ["super+shift+r"], "command": "reveal_in_side_bar"},
+  {"keys": ["super+k", "super+m"], "command": "toggle_minimap"},
+  {"keys": ["option+p"], "command": "side_bar_copy_path_absolute_from_project"},
+  {"keys": ["ctrl+shift+r"], "command": "reindent" , "args": {"single_line": false}}
 ]
 ```
 

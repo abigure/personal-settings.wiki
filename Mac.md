@@ -196,10 +196,16 @@ Perfernces > Sidebar > 隱藏 All my files
 
 ### Go2Shell
 
-在 Termial 執行 `open -a Go2Shell --args config`，會跳出 Preferences
+請把 App Store 版移除，並下載官網版 <http://zipzapmac.com/go2shell>
 
-* 選 iTerm2
-* 指令改為 `cd %PATH%`
+官網版給的是安裝程式，執行後就會幫你放到 Finder 視窗工具列上。
+
+舊版設定
+
+> 在 Terminal 執行 `open -a Go2Shell --args config`，會跳出 Preferences
+> 
+> * 選 iTerm2
+> * 指令改為 `cd %PATH%`
 
 ### 放到 Finder Toolbar
 

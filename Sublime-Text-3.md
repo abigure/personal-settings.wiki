@@ -148,7 +148,7 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
 ``` json
 [
   {"keys": ["super+shift+r"], "command": "reveal_in_side_bar"},
-  {"keys": ["super+k", "super+m"], "command": "toggle_minimap"},
+  {"keys": ["super+k", "super+m"], "command": "chain", "args": { "commands": [ ["toggle_side_bar"], ["toggle_minimap"] ] } },
   {"keys": ["option+p"], "command": "side_bar_copy_path_absolute_from_project"},
   {"keys": ["ctrl+shift+r"], "command": "reindent" , "args": {"single_line": false}}
 ]
@@ -207,5 +207,49 @@ http://ascendbruce.logdown.com/posts/179064-sublime-text-integration-with-ctags
 	"translate_tabs_to_spaces": true,
 	"trim_trailing_white_space_on_save": true,
 	"wide_caret": true
+}
+```
+
+### Package Control.sublime-settings
+
+```
+{
+	"in_process_packages":
+	[
+	],
+	"installed_packages":
+	[
+		"Alignment",
+		"ApplySyntax",
+		"Better CoffeeScript",
+		"BracketHighlighter",
+		"Chain of Command",
+		"Color Highlighter",
+		"CTags",
+		"DashDoc",
+		"Emmet",
+		"ERB-Sublime-Snippets",
+		"Git",
+		"GitGutter",
+		"GitHubinator",
+		"Markdown Preview",
+		"Package Control",
+		"PackageResourceViewer",
+		"Rails Developer Snippets",
+		"Rails Latest Migration",
+		"Railscasts Extended",
+		"Related Files",
+		"RSpec",
+		"SCSS",
+		"Seti_UI",
+		"SideBarEnhancements",
+		"SmartMarkdown",
+		"TrailingSpaces"
+	],
+	"repositories":
+	[
+		"https://github.com/ascendbruce/ERB-Sublime-Snippets",
+		"https://github.com/facelessuser/ApplySyntax"
+	]
 }
 ```
